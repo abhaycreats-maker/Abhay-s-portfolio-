@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Abhay Pandey | Creative Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(120deg,#020617,#0f172a,#020617);
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(12px);
+position:sticky;
+top:0;
+}
+
+nav h1{
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#f43f5e;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:120px 10%;
+flex-wrap:wrap;
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h2{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero-text span{
+background:linear-gradient(90deg,#38bdf8,#f43f5e);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero-text p{
+color:#cbd5f5;
+margin-bottom:20px;
+}
+
+.btn{
+background:linear-gradient(90deg,#38bdf8,#9333ea);
+border:none;
+padding:12px 30px;
+border-radius:30px;
+font-weight:600;
+cursor:pointer;
+transition:0.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px #38bdf8;
+}
+
+/* PROFILE IMAGE */
+
+.hero img{
+width:300px;
+border-radius:25px;
+box-shadow:0 0 50px rgba(56,189,248,.5);
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 10%;
+}
+
+h2{
+font-size:34px;
+margin-bottom:40px;
+}
+
+/* GLASS CARD */
+
+.card{
+background:rgba(255,255,255,0.05);
+border-radius:20px;
+padding:35px;
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,.1);
+}
+
+/* SKILLS */
+
+.skills{
+display:grid;
+gap:20px;
+}
+
+.skill-bar{
+height:10px;
+background:#020617;
+border-radius:20px;
+overflow:hidden;
+}
+
+.skill-fill{
+height:10px;
+background:linear-gradient(90deg,#38bdf8,#f43f5e);
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+.project{
+background:rgba(255,255,255,0.05);
+border-radius:20px;
+overflow:hidden;
+transition:0.4s;
+}
+
+.project:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,.5);
+}
+
+.project img{
+width:100%;
+}
+
+.project h3{
+padding:15px;
+}
+
+.project p{
+padding:0 15px 20px;
+color:#cbd5f5;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+color:#94a3b8;
+border-top:1px solid rgba(255,255,255,.1);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>Abhay Pandey</h1>
+
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div class="hero-text">
+
+<h2>Hello I'm <span>Abhay Pandey</span></h2>
+
+<p>
+Creative Video Editor and Graphic Designer focused on creating engaging
+digital visuals and high-impact thumbnails.
+</p>
+
+<button class="btn">Contact Me</button>
+
+</div>
+
+<img src="profile.jpg">
+
+</div>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+I am a creative designer from Ayodhya with skills in video editing
+and graphic design. I enjoy building engaging content for social
+media and YouTube creators.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div>
+<p>Video Editing</p>
+<div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+</div>
+
+<div>
+<p>Graphic Design</p>
+<div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+</div>
+
+<div>
+<p>Thumbnail Design</p>
+<div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<img src="thumbnail.jpg">
+
+<h3>YouTube Thumbnail</h3>
+
+<p>
+Designed high-impact thumbnails to increase viewer engagement.
+</p>
+
+</div>
+
+<div class="project">
+
+<img src="thumbnail.jpg">
+
+<h3>Video Editing</h3>
+
+<p>
+Edited short-form videos with engaging cuts and effects.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card contact">
+
+<p>Email: abhaycreats@gmail.com</p>
+<p>Location: Ayodhya, India</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© 2026 Abhay Pandey Portfolio
+
+</footer>
+
+</body>
+  </html>
